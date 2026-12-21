@@ -13,17 +13,6 @@ Bengaluru, Karnataka, India
 
 ---
 
-### About
-
-Bengaluru-based professional combining hands-on experience in **automotive technical advisory**, **retail & service operations**, **last-mile mobility**, and **data-accurate back-office work** with modern **Android development** and **Generative AI workflows**.
-
-- **Automotive & Service Ops**: Technical advisory, body shop coordination, cost estimation, and escalation resolution.
-- **Building**: Modern Android apps (`Kotlin`, `Jetpack Compose`, `Material 3`) and interactive web tools (`JavaScript`, `Three.js`).
-- **Certified**: Bosch Skills India · Diploma in Computer Application (DCA) · Magic Bus Youth Skilling Program.
-- **Languages**: English · Kannada · Hindi · Tamil.
-
----
-
 ### Featured Projects
 
 | Project | Description | Stack |
