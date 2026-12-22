@@ -13,15 +13,6 @@ Bengaluru, Karnataka, India
 
 ---
 
-### Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[FluxFile](https://github.com/Ravikiranurl/FluxFile)** | Fast, modern Android file manager with floating drag-and-drop, archive suite (ZIP/7Z/TAR/RAR), Media3 video & music players, Recycle Bin, Material You Dynamic Color & glass blur. | `Kotlin` `Jetpack Compose` `Material 3` `Media3` |
-| **[My-portfolio-](https://github.com/Ravikiranurl/My-portfolio-)** | Interactive 3D WebGL portfolio (`Three.js` with canvas fallback), **AutoOps AI** service-floor workflow hub, and printable Resume & CV. | `JavaScript` `Three.js` `HTML` `CSS` |
-| **[habit-tracker-ultra-](https://github.com/Ravikiranurl/habit-tracker-ultra-)** | **Orbit** — Android habit & routine tracker with scheduled reminders (Android 8.0–15). | `Android` |
-
----
 
 ### Skills & Tools
 
